@@ -22,7 +22,7 @@ We’ll create a Spring Boot application that:
 3. Implements a `BeanPostProcessor` to inject and update these values.
 4. Includes a sample service to demonstrate dynamic updates.
 
-The complete source code is available on [GitHub](https://github.com/jaliatech/db-value-demo). For more Spring Boot resources, check out [Jalia](https://jalia.co.za).
+The complete source code is available on [GitHub](https://github.com/jaspervdbijl/spring-boot-bean-post-processor). For more Spring Boot resources, check out [Jalia](https://jalia.co.za).
 
 ## Prerequisites
 
