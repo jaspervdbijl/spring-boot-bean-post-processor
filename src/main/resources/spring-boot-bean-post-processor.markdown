@@ -303,7 +303,7 @@ spring.datasource.password=
 This approach is particularly useful for applications that need to adapt to changing configurations without downtime. For example:
 - Feature toggles for enabling/disabling[spring-boot-bean-post-processor-blogpost-2.markdown](../../../../../../../Downloads/spring-boot-bean-post-processor-blogpost-2.markdown) functionality.
 - Dynamic thresholds for monitoring or alerting.
-- Environment-specific settings managed centrally.
+- Environment-specific settings are managed centrally.
 
 By integrating this with [Jalia](https://jalia.co.za/), you can explore more tools and tutorials to streamline your Spring Boot development, from advanced configuration management to CI/CD pipelines.
 
@@ -313,6 +313,6 @@ In this post, we’ve demonstrated how to create a Spring Bean Post Processor to
 
 ## About the Author
 
-**Jasper van der Bijl** is a senior software engineer at Jalia with over 20 years of experience in building scalable Java applications. Passionate about Spring Boot and microservices, John enjoys sharing practical solutions to complex problems. Connect with him on [LinkedIn](https://www.linkedin.com/in/jaspervdbijl/) or explore more of his work at [Jalia](https://jalia.co.za).
+**Jasper van der Bijl** is a senior software engineer at Jalia with over 20 years of experience in building scalable Java applications. Passionate about Spring Boot and microservices, Jasper enjoys sharing practical solutions to complex problems. Connect with him on [LinkedIn](https://www.linkedin.com/in/jaspervdbijl/) or explore more of his work at [Jalia](https://jalia.co.za).
 
 Have questions or want to share your implementation? Drop a comment below or reach out on [Jalia](https://jalia.co.za). Happy coding!
